@@ -1,0 +1,141 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #0f172a, #1e3a8a);
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  animation: fadeIn 1s ease;
+}
+
+.left {
+  background: #08142c;
+  padding: 30px;
+  text-align: center;
+}
+
+.profile {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 5px solid cyan;
+  object-fit: cover;
+  margin-bottom: 20px;
+  transition: 0.4s;
+}
+
+.profile:hover {
+  transform: scale(1.05);
+}
+
+.job {
+  color: cyan;
+  margin-bottom: 30px;
+}
+
+.info {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 12px;
+}
+
+.right {
+  padding: 40px;
+}
+
+section {
+  margin-bottom: 40px;
+  animation: slideUp 1s ease;
+}
+
+h2 {
+  color: cyan;
+  margin-bottom: 15px;
+  border-bottom: 2px solid cyan;
+  padding-bottom: 5px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+}
+
+.skill {
+  background: linear-gradient(to right, cyan, royalblue);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.4s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+}
+
+.languages {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.lang {
+  background: rgba(255,255,255,0.1);
+  padding: 15px 20px;
+  border-radius: 15px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .right {
+    padding: 20px;
+  }
+}
